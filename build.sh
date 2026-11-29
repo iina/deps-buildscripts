@@ -137,6 +137,7 @@ run buildscripts/build-libbluray.sh        # depends on fontconfig, freetype, li
 run buildscripts/build-libplacebo.sh       # depends on little-cms2
 run buildscripts/build-libass.sh           # depends on freetype, fribidi, harfbuzz, fontconfig, libunibreak
 run buildscripts/build-ffmpeg.sh           # depends on all Layer 1+2 libs above
+run buildscripts/build-curl.sh             # HTTP/SOCKS client for mpv's libcurl stream backend; uses bundled OpenSSL
 
 # --- Layer 4: mpv ---
 run buildscripts/build-mpv.sh
