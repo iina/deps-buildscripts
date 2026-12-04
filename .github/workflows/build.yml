@@ -86,11 +86,11 @@ jobs:
           path: artifacts/
 
   # ---------------------------------------------------------------------------
-  # Build on Intel (x86_64)
+  # Build x86_64 (cross-compiled on an Apple Silicon runner)
   # ---------------------------------------------------------------------------
   build-x86_64:
     name: Build (x86_64)
-    runs-on: macos-26-intel
+    runs-on: macos-26  # cross-compiled on Apple Silicon
     steps:
       - uses: actions/checkout@v7
 
